@@ -165,6 +165,3 @@ ORDER BY customer_id, version;
 **Sanchita Ghuge**  
 Data Engineer Professional  
 [LinkedIn](https://www.linkedin.com/in/sanchita-ghuge/) | [GitHub](https://github.com/sanchitaghuge)
-
-## License
-MIT License
